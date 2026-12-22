@@ -21,7 +21,7 @@ Besides the JeKa and Java versions, [jeka.properties](jeka.properties) only need
 jeka.kbean.default=project
 
 # Use a build convention defined at https://github.com/jeka-dev/demo-build-conventions
-jeka.classpath=dev.jeka:convention-examples:0.11.80-1
+jeka.classpath=dev.jeka:convention-examples:0.12.1-1
 @convention=on
 ```
 
